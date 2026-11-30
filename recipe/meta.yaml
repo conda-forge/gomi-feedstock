@@ -1,5 +1,5 @@
 {% set name = "gomi" %}
-{% set version = "1.12.0" %}
+{% set version = "1.13.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/babarot/{{ name }}/archive/v{{ version }}.tar.gz
-  sha256: 45012dc97f002879cd8d1d1e58e7c1bac825712e09ed954903d76931f282f379
+  sha256: 64eb6d0c52652a015e0de24255c5b83d11cf505e8deb3b12d90773812603e854
 
 build:
   number: 0
